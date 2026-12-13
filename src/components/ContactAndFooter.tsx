@@ -403,7 +403,15 @@ export function ContactAndFooter({ selectedTopic }: { selectedTopic: string }) {
           <div className="mt-8 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
             <p>© {new Date().getFullYear()} SPD HORIZON. All rights reserved.</p>
             <p>
-              {BRAND.phoneDisplay} · {BRAND.email} · Instagram {BRAND.instagramHandle}
+              {BRAND.phoneDisplay} · {BRAND.email} ·{' '}
+              <a
+                href={BRAND.instagramUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="text-sky-300 hover:text-sky-200 transition-colors"
+              >
+                Instagram {BRAND.instagramHandle}
+              </a>
             </p>
           </div>
         </div>
