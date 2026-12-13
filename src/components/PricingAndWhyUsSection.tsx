@@ -11,20 +11,19 @@ export function PricingAndWhyUsSection({
   return (
     <section id="pricing" className="relative border-b border-white/10 py-20 sm:py-24">
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
-        {/* Section 11: Transparent Pricing — Exact 5 Categories from PDF */}
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="text-xs font-medium tracking-wide text-sky-400">
-              Affordable Pricing &amp; Trust-Building
+              Pricing &amp; Engagement Options
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-white text-balance sm:text-4xl">
-              Clear, introductory investment ranges built for every business size.
+              Choose the right level of support for your business.
             </h2>
           </div>
           <div className="flex items-start gap-2 text-xs text-slate-300 md:max-w-xs">
             <Info className="mt-0.5 h-4 w-4 shrink-0 text-sky-400" />
             <span>
-              Indicative introductory prices. Final quotations depend on project requirements.
+              Select an option to request a quote based on your needs.
             </span>
           </div>
         </div>
@@ -56,10 +55,6 @@ export function PricingAndWhyUsSection({
                     <h3 className="mt-3 font-display text-xl font-semibold text-white">
                       {tier.category}
                     </h3>
-
-                    <p className="mt-4 font-mono-tabular text-3xl font-bold tracking-tight electric-gradient-text">
-                      {tier.range}
-                    </p>
 
                     <p className="mt-3 text-sm leading-relaxed text-slate-300">
                       {tier.summary}
