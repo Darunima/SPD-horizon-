@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useEffect, useState, type FormEvent } from 'react';
-import { BRAND, CORE_SERVICES, PRICING_CATEGORIES } from '../data/spdContent';
+import { BRAND, BUSINESS_SCENARIOS, CORE_SERVICES, PRICING_CATEGORIES } from '../data/spdContent';
 import { GlassTiltCard } from './GlassTiltCard';
 import { SpdHexMark } from './HexagonCluster';
 
@@ -19,9 +19,7 @@ const TOPIC_OPTIONS = [
   'Free 15-Minute Consultation',
   ...PRICING_CATEGORIES.map((p) => p.category),
   ...CORE_SERVICES.map((s) => s.title),
-  'Auto Manufacturer (Coimbatore)',
-  'Real Estate (Chennai)',
-  'Textile Exporter (Tiruppur)',
+  ...BUSINESS_SCENARIOS.map((scenario) => scenario.sector),
 ];
 
 export function ContactAndFooter({ selectedTopic }: { selectedTopic: string }) {

@@ -18,7 +18,6 @@ export interface WorkflowStage {
 
 export interface BusinessScenario {
   id: string;
-  city: string;
   sector: string;
   headline: string;
   flow: string;
@@ -40,7 +39,6 @@ export interface AiCapability {
 export interface PricingCategory {
   id: string;
   category: string;
-  range: string;
   cadence: string;
   summary: string;
   includes: string[];
@@ -222,7 +220,6 @@ export const WORKFLOW_STAGES: WorkflowStage[] = [
 export const BUSINESS_SCENARIOS: BusinessScenario[] = [
   {
     id: 'automotive',
-    city: 'Coimbatore',
     sector: 'Auto Manufacturer',
     headline: 'Performance Dashboards & Clear Growth Strategy',
     flow: 'Stagnant revenue → Performance dashboards + profitability analysis → Clear growth strategy',
@@ -239,7 +236,6 @@ export const BUSINESS_SCENARIOS: BusinessScenario[] = [
   },
   {
     id: 'real-estate',
-    city: 'Chennai',
     sector: 'Real Estate',
     headline: 'CRM & AI Lead Categorization for High-Volume Enquiries',
     flow: '500 monthly enquiries, manual tracking → CRM + AI lead categorization → 40% more conversions',
@@ -256,7 +252,6 @@ export const BUSINESS_SCENARIOS: BusinessScenario[] = [
   },
   {
     id: 'textile',
-    city: 'Tiruppur',
     sector: 'Textile Exporter',
     headline: 'Demand Forecasting & Production Planning',
     flow: 'Inventory chaos → Demand forecasting + production planning → 25% waste reduction',
@@ -396,7 +391,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   {
     id: 'spreadsheets',
     category: 'Ready-to-Use Spreadsheets',
-    range: '₹100 – ₹500',
     cadence: 'Instant Practical Templates',
     summary:
       'Pre-built, structured business spreadsheets designed to organize tracking, reporting, and daily clarity right away.',
@@ -409,7 +403,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   {
     id: 'custom-solutions',
     category: 'Custom Solutions',
-    range: '₹999 – ₹4,999',
     cadence: 'Tailored Build',
     summary:
       'Bespoke tools, custom trackers, and targeted workflow automations built specifically for your business process.',
@@ -422,7 +415,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   {
     id: 'starter-reviews',
     category: 'Business Starter Reviews',
-    range: '₹1,999 – ₹4,999',
     cadence: 'Diagnostic Engagement',
     summary:
       'Focused business audit identifying bottlenecks, hidden manual costs, and clear practical technology upgrades.',
@@ -435,7 +427,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   {
     id: 'pilot-projects',
     category: 'Pilot Projects',
-    range: '₹5,000 – ₹15,000',
     cadence: 'Prove Value First',
     summary:
       'Full pilot implementation of an AI-powered CRM, dashboard, or workflow automation so you prove value before scaling.',
@@ -448,7 +439,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   {
     id: 'monthly-support',
     category: 'Monthly Support',
-    range: '₹2,500 – ₹10,000',
     cadence: 'Per Month · Ongoing',
     summary:
       'Continuous monitoring, updates, reporting refinements, and dedicated technical & strategic care after go-live.',

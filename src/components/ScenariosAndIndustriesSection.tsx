@@ -1,4 +1,4 @@
-import { ArrowUpRight, CheckCircle2, MapPin } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2 } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useState } from 'react';
 import { BUSINESS_SCENARIOS, INDUSTRIES } from '../data/spdContent';
@@ -23,13 +23,13 @@ export function ScenariosAndIndustriesSection({
               Real-World Business Scenarios
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-white text-balance sm:text-4xl">
-              Practical intelligence tailored to regional industry realities.
+              Practical solutions for common industry challenges.
             </h2>
           </div>
 
           <div
             role="tablist"
-            aria-label="Business scenarios by city and sector"
+            aria-label="Business scenarios by sector"
             className="flex flex-wrap items-center gap-1.5 rounded-xl border border-white/10 bg-slate-900/70 p-1.5"
           >
             {BUSINESS_SCENARIOS.map((item) => {
@@ -47,7 +47,7 @@ export function ScenariosAndIndustriesSection({
                       : 'text-slate-300 hover:bg-white/5 hover:text-white'
                   }`}
                 >
-                  {item.sector} · {item.city}
+                  {item.sector}
                 </button>
               );
             })}
@@ -66,14 +66,7 @@ export function ScenariosAndIndustriesSection({
             <GlassTiltCard caustic className="rounded-2xl p-7 sm:p-10">
               <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
                 <div className="lg:col-span-7">
-                  <div className="flex items-center gap-2 text-xs font-medium text-sky-300">
-                    <MapPin className="h-3.5 w-3.5 shrink-0" />
-                    <span>{activeScenario.city}</span>
-                    <span aria-hidden="true" className="text-slate-600">
-                      ·
-                    </span>
-                    <span>{activeScenario.sector}</span>
-                  </div>
+                  <p className="text-xs font-medium text-sky-300">{activeScenario.sector}</p>
 
                   <h3 className="mt-3 font-display text-2xl font-semibold text-white text-balance sm:text-3xl">
                     {activeScenario.headline}
@@ -118,9 +111,7 @@ export function ScenariosAndIndustriesSection({
 
                   <button
                     type="button"
-                    onClick={() =>
-                      onRequestScenarioConsult(`${activeScenario.sector} (${activeScenario.city})`)
-                    }
+                    onClick={() => onRequestScenarioConsult(activeScenario.sector)}
                     className="mt-6 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl border border-sky-400/35 bg-sky-500/15 px-5 py-2.5 text-xs font-semibold text-sky-100 transition-colors duration-200 hover:bg-sky-500/25 whitespace-nowrap cursor-pointer"
                   >
                     <span>Discuss a {activeScenario.sector} Pilot</span>
